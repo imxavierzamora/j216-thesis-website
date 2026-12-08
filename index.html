@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lorem Ipsum | Dolor Sit Amet</title>
+  <meta name="description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;600;700&family=Poppins:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Video hero: the video stays pinned full-screen while the title
+         scrolls up over it, then the navy section below slides in.
+         To change the video, replace assets/video/arms-down.mp4. -->
+    <section class="video-hero" aria-label="Introduction">
+      <div class="video-hero__media" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="auto" poster="assets/img/arms-down-poster.jpg">
+          <source src="assets/video/arms-down.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="video-hero__content">
+        <div class="video-hero__intro">
+          <!-- Title sits in the lower third of the video. main.js sizes each
+               .fit-line to 90% of the screen width, then reveals the letters
+               one at a time in random order (data-reveal-seconds = total time). -->
+          <h1 class="video-hero__heading" data-reveal-seconds="6">
+            <span class="fit-line fit-line--kicker">Prevention From the Inside</span>
+            <span class="fit-line">Can Gun Violence Be Treated Like a Public Health Problem?</span>
+          </h1>
+          <div class="scroll-cue">Scroll</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pinned statement: the italic word changes as you scroll -->
+    <section class="rotator" aria-label="Statement">
+      <div class="rotator__stage">
+        <div class="wrap">
+          <p class="label">Lorem ipsum</p>
+          <p class="rotator__line">
+            Lorem ipsum dolor sit.<br>
+            Consectetur adipiscing
+            <span class="rotator__slot">
+              <span class="rotator__word">elit.</span>
+              <span class="rotator__word">tempor.</span>
+              <span class="rotator__word">magna aliqua.</span>
+              <span class="rotator__word">veniam.</span>
+            </span>
+          </p>
+          <div class="rotator__dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navy video band: a YouTube embed. To change it, swap the video ID
+         (the part after /embed/) in the src below. -->
+    <section class="section section--deep video-band" aria-label="Video">
+      <div class="wrap">
+        <div class="frame frame--wide frame--video reveal">
+          <iframe src="https://www.youtube-nocookie.com/embed/rYuSAHAFtMk?rel=0" title="Video" loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full photo background: the image is set in .section--photo in styles.css -->
+    <section class="section section--photo">
+      <div class="wrap grid-2">
+        <div>
+          <p class="label reveal">Lorem Ipsum</p>
+          <h2 class="reveal">Lorem ipsum dolor, sit amet, and <em>consectetur</em>, adipiscing elit.</h2>
+        </div>
+        <div>
+          <p class="reveal" data-delay="1">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          <p class="reveal" data-delay="2">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <p class="reveal" data-delay="3">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offset stacking cards.
+         The left column stays put while the cards scroll up on the right.
+         Each card sticks a little lower and a little narrower than the one
+         before it, so the edges of the earlier cards stay visible.
+         Add a card by copying an <article class="program-card">. -->
+    <section class="programs" aria-labelledby="programs-title">
+      <div class="programs__inner">
+        <div class="programs__aside">
+          <div class="programs__sticky">
+            <p class="label">Lorem Ipsum</p>
+            <h2 id="programs-title">Lorem ipsum dolor sit amet.</h2>
+            <ol class="programs__index" aria-hidden="true">
+              <li class="is-active">Lorem Ipsum</li>
+              <li>Dolor Sit Amet</li>
+              <li>Consectetur Adipiscing</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="programs__cards">
+          <article class="program-card program-card--light">
+            <h3>Lorem Ipsum</h3>
+            <div class="program-card__media"><img src="assets/img/card-1.jpg" alt="" loading="lazy"></div>
+            <div class="program-card__body">
+              <p><strong>Lorem ipsum dolor sit amet.</strong> Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+          </article>
+
+          <article class="program-card program-card--blue">
+            <h3>Dolor Sit Amet</h3>
+            <div class="program-card__media"><img src="assets/img/card-2.webp" alt="" loading="lazy"></div>
+            <div class="program-card__body">
+              <p><strong>Duis aute irure dolor.</strong> In reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+          </article>
+
+          <article class="program-card program-card--dark">
+            <h3>Consectetur Adipiscing</h3>
+            <div class="program-card__media"><img src="assets/img/card-3.webp" alt="" loading="lazy" style="object-position: 50% 12%"></div>
+            <div class="program-card__body">
+              <p><strong>Sed ut perspiciatis unde omnis iste natus error.</strong> Sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--deep cta-band">
+      <div class="wrap narrow">
+        <p class="label reveal">Lorem ipsum dolor</p>
+        <p class="pullquote reveal">Sit amet, consectetur adipiscing elit.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

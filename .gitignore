@@ -1,0 +1,18 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.claude/
+
+# Large local video files. The hero video (arms-down.mp4, ~15 MB) is the one
+# exception, so the site works when hosted from GitHub.
+assets/video/*.mp4
+assets/video/*.mov
+!assets/video/arms-down.mp4
+
+# Personal working files (photo edits, old copies)
+*.acr
+* OLD.*
+
+# Upload bundle for GoDaddy (built locally, not tracked)
+*.zip
